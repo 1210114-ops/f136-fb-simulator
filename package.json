@@ -1,0 +1,8 @@
+{
+  "name": "ferrari-458-f136-fb-high-fidelity-simulator",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {"dev": "vite", "build": "tsc -b && vite build", "preview": "vite preview"},
+  "dependencies": {"@types/three": "^0.187.0", "three": "^0.187.0", "typescript": "^5.8.3", "vite": "^7.1.7"}
+}
